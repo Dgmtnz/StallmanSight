@@ -1,3 +1,7 @@
+[![🇬🇧 English](https://img.shields.io/badge/🇬🇧_English-red.svg)](README.en.md)
+[![🇪🇸 Español](https://img.shields.io/badge/🇪🇸_Español-yellow.svg)](README.md)
+
+
 # StallmanSight
 
 StallmanSight es una aplicación de código abierto para Android inspirada en la innovadora aplicación Da Vinci Eye. Utiliza la cámara de tu dispositivo para superponer imágenes, ayudando a los artistas a visualizar sus obras antes de que la primera pincelada toque el lienzo.
